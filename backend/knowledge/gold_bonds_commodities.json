@@ -1,0 +1,86 @@
+[
+  {
+    "id": "gbc-001",
+    "title": "Gold as a Portfolio Hedge",
+    "category": "GOLD_AND_COMMODITIES",
+    "content": "Gold has historically served as a hedge against inflation, currency devaluation, and geopolitical uncertainty. During periods of market stress, gold often exhibits negative correlation with equities — when stocks fall, gold tends to rise. A common allocation recommendation is 5-15% of a portfolio in gold. Gold can be held through physical bullion, ETFs (GLD, IAU, SGOL), futures (GC=F), or sovereign gold bonds in India. Gold's annualized return over 50 years is approximately 7-8%, but its primary role is portfolio protection rather than growth.",
+    "tags": "gold,hedge,inflation,safe haven,portfolio protection,GLD,IAU,SGOL"
+  },
+  {
+    "id": "gbc-002",
+    "title": "Gold ETFs vs Physical Gold vs Sovereign Gold Bonds",
+    "category": "GOLD_AND_COMMODITIES",
+    "content": "Gold ETFs (like GLD, IAU) track gold prices and trade like stocks with high liquidity and low expense ratios (0.25-0.40%). Physical gold carries storage costs and making charges but has no counterparty risk. Sovereign Gold Bonds (SGBs) in India offer 2.5% annual interest on top of gold price appreciation, with tax-free capital gains at maturity (8 years). SGBs are ideal for Indian investors due to the interest income advantage. Digital gold platforms also offer small-denomination gold purchases.",
+    "tags": "gold ETF,GLD,IAU,sovereign gold bonds,SGB,physical gold,digital gold,India"
+  },
+  {
+    "id": "gbc-003",
+    "title": "Bond Fundamentals and Fixed Income",
+    "category": "BONDS_AND_FIXED_INCOME",
+    "content": "Bonds are fixed-income securities where you lend money to a government or corporation in exchange for periodic interest (coupon) payments and the return of principal at maturity. Bonds are less volatile than stocks and provide steady income. Key metrics include yield to maturity (YTM), duration (interest rate sensitivity), and credit rating. Government bonds (Treasury bonds) are considered risk-free, while corporate bonds carry default risk. Bond ETFs like TLT (20+ year Treasury), BND (total bond market), and AGG (aggregate bond) provide easy diversified bond exposure.",
+    "tags": "bonds,fixed income,treasury,corporate bonds,yield,duration,TLT,BND,AGG,coupon"
+  },
+  {
+    "id": "gbc-004",
+    "title": "Bond Duration and Interest Rate Risk",
+    "category": "BONDS_AND_FIXED_INCOME",
+    "content": "Duration measures a bond's sensitivity to interest rate changes. A bond with 10-year duration will lose approximately 10% in value if interest rates rise by 1%. Long-term bonds (TLT, 20+ year Treasury) have high duration and are very sensitive to rate changes. Short-term bonds (SHY, 1-3 year Treasury) have low duration and are more stable. When the Federal Reserve raises rates, bond prices fall; when rates are cut, bond prices rise. Investors expecting rate cuts should consider long-duration bonds for capital appreciation.",
+    "tags": "duration,interest rate risk,rate sensitivity,TLT,SHY,IEF,Federal Reserve,rate cuts"
+  },
+  {
+    "id": "gbc-005",
+    "title": "Asset Allocation: Stocks vs Bonds vs Gold",
+    "category": "PORTFOLIO_CONSTRUCTION",
+    "content": "A balanced portfolio allocates across asset classes based on risk tolerance and time horizon. Classic models include: Conservative (30% stocks, 50% bonds, 20% gold), Balanced (60% stocks, 30% bonds, 10% gold), Aggressive (80% stocks, 10% bonds, 10% gold). The 'All-Weather' portfolio (Ray Dalio) suggests 30% stocks, 40% long-term bonds, 15% intermediate bonds, 7.5% gold, 7.5% commodities. Younger investors with longer time horizons can afford higher stock allocations. Rebalancing quarterly or annually helps maintain target allocations.",
+    "tags": "asset allocation,stocks,bonds,gold,balanced portfolio,all-weather,rebalancing,risk tolerance"
+  },
+  {
+    "id": "gbc-006",
+    "title": "Indian Government Bonds and Debt Instruments",
+    "category": "BONDS_AND_FIXED_INCOME",
+    "content": "Indian investors have access to government securities (G-Secs), Treasury bills (T-bills), state development loans (SDLs), and RBI floating rate bonds. G-Secs offer sovereign guarantee with yields of 7-7.5%. Debt mutual funds invest in a mix of government and corporate bonds, offering tax efficiency. Public Provident Fund (PPF) offers 7.1% tax-free returns with a 15-year lock-in. Fixed deposits provide guaranteed returns but are less tax-efficient. For international bond exposure, investors can use ETFs like TLT or BND through global trading platforms.",
+    "tags": "India,G-Sec,treasury bills,SDL,RBI bonds,PPF,debt funds,fixed deposits"
+  },
+  {
+    "id": "gbc-007",
+    "title": "Commodities as an Asset Class",
+    "category": "GOLD_AND_COMMODITIES",
+    "content": "Commodities include gold, silver (SLV), oil (USO), agricultural products, and industrial metals. They provide inflation protection and portfolio diversification since their returns are often uncorrelated with stocks and bonds. Commodity exposure can be obtained through ETFs, futures, or commodity-focused mutual funds. Silver tends to be more volatile than gold but has industrial demand. Oil prices are driven by supply/demand dynamics and geopolitical factors. A typical commodities allocation is 5-10% of a diversified portfolio.",
+    "tags": "commodities,silver,SLV,oil,USO,inflation protection,diversification,natural resources"
+  },
+  {
+    "id": "gbc-008",
+    "title": "Yield Curve and Economic Signals",
+    "category": "BONDS_AND_FIXED_INCOME",
+    "content": "The yield curve plots bond yields across different maturities. A normal yield curve slopes upward — longer-term bonds yield more than short-term. An inverted yield curve (short-term yields exceed long-term) has historically predicted recessions with high accuracy, typically 12-18 months before. A flat yield curve signals uncertainty. The 10-year Treasury yield (^TNX) is a key economic indicator affecting mortgage rates, stock valuations, and corporate borrowing costs. Monitoring the 2-year vs 10-year spread helps assess recession risk.",
+    "tags": "yield curve,inverted yield curve,recession,10-year treasury,TNX,economic indicators,spread"
+  },
+  {
+    "id": "gbc-009",
+    "title": "Gold Price Drivers and Market Dynamics",
+    "category": "GOLD_AND_COMMODITIES",
+    "content": "Gold prices are driven by: (1) Real interest rates — gold thrives when real rates are negative or falling, (2) US dollar strength — gold moves inversely to USD, (3) Geopolitical risk — wars, sanctions, and uncertainty boost gold demand, (4) Central bank buying — central banks globally have been net gold buyers, (5) Inflation expectations — gold preserves purchasing power. Gold typically performs well during stagflation (high inflation + slow growth) and poorly during periods of rising real interest rates and strong economic growth.",
+    "tags": "gold price,real interest rates,US dollar,geopolitics,central banks,inflation,stagflation"
+  },
+  {
+    "id": "gbc-010",
+    "title": "Indian Stock Market Basics (NSE/BSE)",
+    "category": "INDIAN_MARKET",
+    "content": "The National Stock Exchange (NSE) and Bombay Stock Exchange (BSE) are India's two main exchanges. Key indices include Nifty 50 (top 50 NSE companies) and Sensex (top 30 BSE companies). Trading hours are 9:15 AM to 3:30 PM IST. Indian brokers like Zerodha, Groww, and Upstox offer low-cost trading. The Securities and Exchange Board of India (SEBI) regulates the market. Long-term capital gains (over 1 year) above Rs 1 lakh are taxed at 10%. Short-term gains are taxed at 15%. Dividend income is taxed at the investor's slab rate.",
+    "tags": "NSE,BSE,Nifty,Sensex,SEBI,India,Zerodha,Groww,capital gains tax,Indian market"
+  },
+  {
+    "id": "gbc-011",
+    "title": "Mutual Funds and SIP in India",
+    "category": "INDIAN_MARKET",
+    "content": "Systematic Investment Plans (SIPs) are the Indian equivalent of dollar-cost averaging. Investors commit a fixed amount monthly to mutual funds. Indian mutual funds are categorized as equity (large-cap, mid-cap, small-cap, flexi-cap), debt (liquid, short-term, gilt), hybrid (balanced advantage, aggressive hybrid), and index funds (Nifty 50 index fund, Nifty Next 50). ELSS funds offer tax deduction under Section 80C with a 3-year lock-in. Direct plans have lower expense ratios than regular plans. AMCs like HDFC, SBI, ICICI, and Axis are major fund houses.",
+    "tags": "SIP,mutual funds,India,ELSS,Section 80C,index funds,Nifty,direct plan,AMC"
+  },
+  {
+    "id": "gbc-012",
+    "title": "Currency Risk in International Investing",
+    "category": "PORTFOLIO_CONSTRUCTION",
+    "content": "When Indian investors buy US-listed ETFs (GLD, TLT, AAPL), they face currency risk from INR/USD fluctuations. If the rupee weakens against the dollar, international holdings gain additional value in INR terms; if the rupee strengthens, returns are reduced. Over the long term, the rupee has historically depreciated 3-4% annually against the dollar, providing a tailwind for US-denominated investments. Currency hedging is available but adds cost. Diversifying across currencies is itself a form of risk management.",
+    "tags": "currency risk,INR,USD,international investing,forex,rupee depreciation,hedging"
+  }
+]

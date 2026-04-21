@@ -1,0 +1,72 @@
+[
+  {
+    "id": "risk-001",
+    "title": "Risk Tolerance Assessment",
+    "category": "RISK_MANAGEMENT",
+    "content": "Risk tolerance is your ability and willingness to endure declines in your investment portfolio. It's determined by financial capacity (income, expenses, time horizon, net worth) and emotional capacity (how you react to losses). Conservative investors should hold 30-40% stocks, moderate investors 50-70%, and aggressive investors 80-100%. Your risk tolerance should be reassessed during major life events (job change, marriage, retirement approaching). Never invest more than you can afford to lose in high-risk assets.",
+    "tags": "risk tolerance,assessment,conservative,moderate,aggressive,investor profile"
+  },
+  {
+    "id": "risk-002",
+    "title": "Sharpe Ratio Explained",
+    "category": "RISK_MANAGEMENT",
+    "content": "The Sharpe Ratio measures risk-adjusted return by comparing excess return (above the risk-free rate) to volatility. Formula: (Portfolio Return - Risk-Free Rate) / Portfolio Standard Deviation. A Sharpe Ratio above 1.0 is considered good, above 2.0 is very good, and above 3.0 is excellent. It helps compare investments with different risk levels on a level playing field. Limitations: it treats upside and downside volatility equally, and it can be misleading for non-normally distributed returns.",
+    "tags": "Sharpe ratio,risk-adjusted return,performance,volatility,risk-free rate"
+  },
+  {
+    "id": "risk-003",
+    "title": "Maximum Drawdown",
+    "category": "RISK_MANAGEMENT",
+    "content": "Maximum drawdown measures the largest peak-to-trough decline in portfolio value before a new peak is reached. It represents the worst-case scenario an investor would have experienced. The S&P 500's maximum drawdown during the 2008 financial crisis was approximately 57%. Understanding maximum drawdown helps set realistic expectations and stress-test your portfolio. A portfolio with lower maximum drawdown may be preferable even if it has slightly lower returns, as large drawdowns require disproportionately large gains to recover (a 50% loss requires a 100% gain to break even).",
+    "tags": "maximum drawdown,peak to trough,worst case,recovery,loss,risk measurement"
+  },
+  {
+    "id": "risk-004",
+    "title": "Hedging Strategies for Retail Investors",
+    "category": "RISK_MANAGEMENT",
+    "content": "Hedging reduces portfolio risk through offsetting positions. Common retail hedging strategies include: diversification across uncorrelated assets, holding bonds or gold as a counterbalance to stocks, using put options for downside protection, and inverse ETFs for short-term hedging. Stop-loss orders provide automatic protection. The cost of hedging (premiums, opportunity cost) should be weighed against the protection provided. Perfect hedging eliminates all risk but also all potential gain — the goal is optimal, not maximum, hedging.",
+    "tags": "hedging,put options,inverse ETFs,gold,bonds,downside protection"
+  },
+  {
+    "id": "risk-005",
+    "title": "Correlation and Portfolio Risk",
+    "category": "RISK_MANAGEMENT",
+    "content": "Portfolio risk depends not just on individual asset risks but on how assets correlate with each other. Two assets with low correlation can reduce overall portfolio volatility even if each is volatile individually. The portfolio variance formula accounts for correlations between all asset pairs. During market stress, correlations tend to increase (correlation breakdown), reducing diversification benefits when they're needed most. This is why some investors include truly uncorrelated assets like managed futures or market-neutral strategies.",
+    "tags": "correlation,portfolio risk,diversification,variance,covariance,stress testing"
+  },
+  {
+    "id": "risk-006",
+    "title": "Sortino Ratio vs Sharpe Ratio",
+    "category": "RISK_MANAGEMENT",
+    "content": "The Sortino Ratio is a modification of the Sharpe Ratio that only penalizes downside volatility (negative returns). Formula: (Portfolio Return - Risk-Free Rate) / Downside Deviation. Unlike the Sharpe Ratio, it doesn't penalize upside volatility, which investors typically welcome. A higher Sortino Ratio indicates better risk-adjusted returns considering only harmful volatility. The Sortino Ratio is particularly useful for evaluating strategies with asymmetric return distributions.",
+    "tags": "Sortino ratio,downside risk,Sharpe comparison,risk-adjusted,downside deviation"
+  },
+  {
+    "id": "risk-007",
+    "title": "Black Swan Events",
+    "category": "RISK_MANAGEMENT",
+    "content": "Black swan events are rare, unpredictable occurrences with severe market impact. Examples include the 2008 financial crisis, COVID-19 crash, and 9/11. These events often cause correlations to spike to 1.0, making traditional diversification ineffective. Protection strategies include maintaining cash reserves (5-15% of portfolio), using tail-risk hedging through deep out-of-the-money puts, and building robust portfolios that can withstand extreme scenarios. The key insight is that models based on normal distributions underestimate the probability and impact of extreme events.",
+    "tags": "black swan,tail risk,extreme events,crisis,market crash,fat tails"
+  },
+  {
+    "id": "risk-008",
+    "title": "Leverage and Margin Risk",
+    "category": "RISK_MANAGEMENT",
+    "content": "Leverage amplifies both gains and losses by using borrowed money to invest. Margin accounts allow buying securities with borrowed funds, typically up to 2x your capital. A margin call occurs when your equity drops below the maintenance requirement (usually 25-30%), forcing you to deposit more funds or sell positions at potentially unfavorable prices. Leveraged ETFs can decay in value over time due to daily rebalancing. Leverage is inappropriate for most retail investors and should only be used by experienced traders with strict risk management.",
+    "tags": "leverage,margin,margin call,borrowed money,amplified risk,leveraged ETFs"
+  },
+  {
+    "id": "risk-009",
+    "title": "Sector Concentration Risk",
+    "category": "RISK_MANAGEMENT",
+    "content": "Sector concentration risk occurs when a portfolio is heavily weighted toward one industry. A general guideline is to limit any single sector to less than 30% of your portfolio. Technology sector concentration has been a common issue, especially during the dot-com bubble when tech-heavy portfolios lost 70-80% of their value. Sector-specific risks include regulatory changes, commodity price shifts, and technological disruption. Regular monitoring and rebalancing helps maintain sector diversification. Consider sector ETFs to gain exposure without individual stock risk.",
+    "tags": "sector concentration,technology,diversification,regulatory risk,sector allocation"
+  },
+  {
+    "id": "risk-010",
+    "title": "Behavioral Risk: Common Investor Mistakes",
+    "category": "RISK_MANAGEMENT",
+    "content": "Behavioral biases are the biggest risk for most investors. Common mistakes include: loss aversion (feeling losses 2x more than equivalent gains), recency bias (overweighting recent events), herd mentality (following the crowd), overconfidence (overestimating your ability to pick stocks or time markets), and anchoring (fixating on purchase price when deciding to sell). Combating these biases requires a written investment plan, predetermined buy/sell rules, regular portfolio reviews on a schedule, and avoiding checking your portfolio too frequently during volatile markets.",
+    "tags": "behavioral finance,psychology,loss aversion,herd mentality,overconfidence,biases"
+  }
+]

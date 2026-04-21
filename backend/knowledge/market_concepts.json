@@ -1,0 +1,107 @@
+[
+  {
+    "id": "mkt-001",
+    "title": "Price-to-Earnings (P/E) Ratio",
+    "category": "MARKET_CONCEPTS",
+    "content": "The P/E ratio measures a company's current share price relative to its earnings per share (EPS). A high P/E suggests investors expect higher future growth, while a low P/E may indicate undervaluation or declining business. The average S&P 500 P/E ratio historically ranges from 15-20. Forward P/E uses estimated future earnings and is often more relevant. Comparing P/E ratios within the same sector is more meaningful than cross-sector comparisons, as growth sectors naturally command higher P/E ratios.",
+    "tags": "P/E ratio,valuation,earnings,EPS,fundamental analysis"
+  },
+  {
+    "id": "mkt-002",
+    "title": "Bull and Bear Markets",
+    "category": "MARKET_CONCEPTS",
+    "content": "A bull market is characterized by rising prices (typically 20%+ from recent lows) and investor optimism. A bear market involves declining prices (20%+ from recent highs) and widespread pessimism. The average bull market lasts about 4-5 years with average gains of 150%+, while the average bear market lasts about 10-14 months with average declines of 30-35%. Understanding market cycles helps investors maintain perspective and avoid panic selling during downturns or euphoric buying at peaks.",
+    "tags": "bull market,bear market,market cycles,trends,investor sentiment"
+  },
+  {
+    "id": "mkt-003",
+    "title": "Market Capitalization Categories",
+    "category": "MARKET_CONCEPTS",
+    "content": "Market capitalization (market cap) is calculated by multiplying a company's outstanding shares by its current stock price. Categories: Mega-cap ($200B+), Large-cap ($10B-200B), Mid-cap ($2B-10B), Small-cap ($300M-2B), Micro-cap (under $300M). Large-cap stocks tend to be more stable with lower growth potential, while small-cap stocks offer higher growth potential with more volatility. A diversified portfolio often includes exposure across multiple market cap categories.",
+    "tags": "market cap,large cap,small cap,mid cap,company size,classification"
+  },
+  {
+    "id": "mkt-004",
+    "title": "Sector Rotation Strategy",
+    "category": "MARKET_CONCEPTS",
+    "content": "Sector rotation involves shifting portfolio allocation between sectors based on the economic cycle. During economic expansion, cyclical sectors like technology and consumer discretionary tend to outperform. During contraction, defensive sectors like utilities, healthcare, and consumer staples typically hold up better. The four phases are: early expansion (financials, technology), mid expansion (industrials, materials), late expansion (energy, healthcare), and recession (utilities, consumer staples).",
+    "tags": "sector rotation,economic cycle,cyclical,defensive,sectors,timing"
+  },
+  {
+    "id": "mkt-005",
+    "title": "Interest Rates and Stock Market",
+    "category": "MARKET_CONCEPTS",
+    "content": "Interest rates have an inverse relationship with stock valuations. When rates rise, borrowing costs increase for companies, potentially reducing earnings and making bonds more attractive relative to stocks. When rates fall, stocks become more attractive. Growth stocks are particularly sensitive to rate changes because their valuations depend heavily on future earnings. The Federal Reserve's rate decisions are among the most closely watched events in financial markets. Rate expectations often matter more than actual rate changes.",
+    "tags": "interest rates,Fed,Federal Reserve,monetary policy,bonds,growth stocks"
+  },
+  {
+    "id": "mkt-006",
+    "title": "Moving Averages as Indicators",
+    "category": "MARKET_CONCEPTS",
+    "content": "Moving averages smooth price data to identify trends. The 50-day moving average (short-term) and 200-day moving average (long-term) are most widely used. A 'golden cross' occurs when the 50-day crosses above the 200-day, signaling bullish momentum. A 'death cross' is the opposite, signaling bearish momentum. Moving averages work best in trending markets and can produce false signals in sideways markets. They are lagging indicators — they confirm trends rather than predict them.",
+    "tags": "moving averages,technical analysis,golden cross,death cross,50-day,200-day"
+  },
+  {
+    "id": "mkt-007",
+    "title": "Market Correlation",
+    "category": "MARKET_CONCEPTS",
+    "content": "Correlation measures how two assets move in relation to each other, ranging from -1 (perfectly inverse) to +1 (perfectly correlated). Correlation of 0 means no relationship. Stocks in the same sector often have correlations above 0.7. During market crises, correlations tend to increase as most assets sell off together. Effective diversification seeks assets with low or negative correlations. International stocks, bonds, commodities, and real estate often provide correlation benefits to a stock-heavy portfolio.",
+    "tags": "correlation,diversification,portfolio construction,asset classes,risk"
+  },
+  {
+    "id": "mkt-008",
+    "title": "Volatility Index (VIX)",
+    "category": "MARKET_CONCEPTS",
+    "content": "The VIX, known as the 'fear index', measures expected 30-day volatility of the S&P 500 based on options prices. A VIX below 15 indicates low volatility and market complacency. A VIX between 15-25 represents normal conditions. A VIX above 25 signals high fear and uncertainty. During market crashes, VIX can spike above 40-80. Some investors use VIX spikes as contrarian buying opportunities, as extreme fear often precedes market rebounds. VIX tends to mean-revert over time.",
+    "tags": "VIX,volatility,fear index,options,market sentiment,risk indicator"
+  },
+  {
+    "id": "mkt-009",
+    "title": "Earnings Season Impact",
+    "category": "MARKET_CONCEPTS",
+    "content": "Earnings season occurs quarterly when public companies report financial results. Key metrics include revenue, EPS (earnings per share), and forward guidance. Stock prices often move more on guidance than on actual results. A company can beat earnings estimates but fall if guidance disappoints. Pre-earnings IV (implied volatility) typically increases, making options more expensive. The first two weeks of earnings season (when major banks and tech companies report) often set the tone for the overall market direction.",
+    "tags": "earnings,quarterly reports,EPS,guidance,earnings season,volatility"
+  },
+  {
+    "id": "mkt-010",
+    "title": "Inflation and Investments",
+    "category": "MARKET_CONCEPTS",
+    "content": "Inflation erodes purchasing power over time. Investments need to outpace inflation to generate real returns. Historically, stocks have been the best long-term inflation hedge, returning about 7% annually after inflation. Real estate and commodities also provide inflation protection. Fixed-income investments (bonds) are most vulnerable to inflation as their fixed payments lose real value. TIPS (Treasury Inflation-Protected Securities) adjust for inflation. During high inflation, companies with pricing power tend to outperform.",
+    "tags": "inflation,real returns,purchasing power,TIPS,commodities,pricing power"
+  },
+  {
+    "id": "mkt-011",
+    "title": "ETFs vs Individual Stocks",
+    "category": "MARKET_CONCEPTS",
+    "content": "ETFs (Exchange-Traded Funds) offer instant diversification, lower costs, and easier management compared to individual stocks. Index ETFs like SPY (S&P 500) provide broad market exposure. Individual stocks offer higher potential returns but require more research and carry more risk. Most professional fund managers underperform index funds over 10+ year periods. A common strategy combines core ETF holdings for stability with individual stock picks for potential outperformance (core-satellite approach).",
+    "tags": "ETFs,index funds,individual stocks,diversification,passive investing,SPY"
+  },
+  {
+    "id": "mkt-012",
+    "title": "Support and Resistance Levels",
+    "category": "MARKET_CONCEPTS",
+    "content": "Support is a price level where buying interest is strong enough to prevent further decline. Resistance is where selling pressure prevents further advance. These levels are identified by historical price action — previous highs become resistance, previous lows become support. When support breaks, it often becomes new resistance and vice versa. Round numbers (like $100, $200) often act as psychological support/resistance. Volume at these levels confirms their strength.",
+    "tags": "support,resistance,technical analysis,price levels,chart patterns"
+  },
+  {
+    "id": "mkt-013",
+    "title": "Beta and Systematic Risk",
+    "category": "MARKET_CONCEPTS",
+    "content": "Beta measures a stock's volatility relative to the overall market. A beta of 1.0 means the stock moves in line with the market. Beta above 1.0 indicates higher volatility (tech stocks often have betas of 1.2-1.5). Beta below 1.0 indicates lower volatility (utilities typically have betas of 0.4-0.6). Negative beta means the stock moves inversely to the market. Beta is useful for understanding how a stock will behave during market moves but doesn't capture company-specific risks.",
+    "tags": "beta,systematic risk,volatility,market sensitivity,CAPM"
+  },
+  {
+    "id": "mkt-014",
+    "title": "Liquidity in Investing",
+    "category": "MARKET_CONCEPTS",
+    "content": "Liquidity refers to how quickly and easily an asset can be bought or sold without significantly affecting its price. Highly liquid assets (large-cap stocks, major ETFs) have tight bid-ask spreads and high trading volumes. Illiquid assets (small-cap stocks, real estate, private equity) may have wide spreads and difficulty selling. Liquidity risk increases during market stress when sellers outnumber buyers. Always consider liquidity when building a portfolio, especially for positions you may need to exit quickly.",
+    "tags": "liquidity,bid-ask spread,trading volume,market depth,illiquidity risk"
+  },
+  {
+    "id": "mkt-015",
+    "title": "Dollar Strength and Global Investing",
+    "category": "MARKET_CONCEPTS",
+    "content": "The US Dollar Index (DXY) measures the dollar's strength against major currencies. A strong dollar reduces returns from international investments when converted back to USD and hurts US exporters but benefits importers. A weak dollar boosts international investment returns and helps US exporters. Currency risk is an important consideration for global portfolios. Some investors hedge currency exposure, while others view it as an additional diversification benefit.",
+    "tags": "dollar strength,DXY,currency risk,international investing,forex,global"
+  }
+]

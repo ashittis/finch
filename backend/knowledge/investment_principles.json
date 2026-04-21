@@ -1,0 +1,107 @@
+[
+  {
+    "id": "inv-001",
+    "title": "Diversification Fundamentals",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Diversification is the practice of spreading investments across various financial instruments, industries, and other categories to reduce exposure to any single asset or risk. A well-diversified portfolio typically holds 15-30 positions across 5-7 different sectors. The goal is to maximize returns by investing in different areas that would each react differently to the same event. Studies show that about 90% of unsystematic risk can be eliminated with a portfolio of 20-30 stocks across different sectors.",
+    "tags": "diversification,risk,sectors,correlation,portfolio construction"
+  },
+  {
+    "id": "inv-002",
+    "title": "Dollar-Cost Averaging Strategy",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Dollar-cost averaging (DCA) is an investment strategy where you invest a fixed dollar amount at regular intervals, regardless of the asset's price. When prices are low, you buy more shares; when prices are high, you buy fewer shares. This approach reduces the impact of volatility on the overall purchase and eliminates the need to time the market. DCA is particularly effective for long-term investors and helps overcome the emotional barriers of investing during market downturns.",
+    "tags": "DCA,dollar-cost averaging,systematic investing,volatility,timing"
+  },
+  {
+    "id": "inv-003",
+    "title": "Position Sizing and Concentration Risk",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Position sizing determines how much capital to allocate to each investment. A common rule is that no single position should exceed 25% of your total portfolio value. Concentration risk occurs when too much capital is allocated to a single stock, sector, or asset class. While concentrated positions can lead to outsized gains, they also expose the portfolio to significant downside risk. Professional portfolio managers typically limit individual positions to 5-10% for diversified portfolios.",
+    "tags": "position sizing,concentration risk,allocation,portfolio management,risk"
+  },
+  {
+    "id": "inv-004",
+    "title": "When to Take Profits",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Profit-taking is the act of selling an asset that has appreciated in value. Common profit-taking strategies include selling when a stock reaches a 20-30% gain, using trailing stop-losses, or rebalancing when an asset becomes overweight in your portfolio. The decision should consider tax implications, the stock's future potential, and your overall portfolio balance. Some investors use a tiered approach: selling 25% at a 20% gain, another 25% at 30%, and holding the rest for long-term appreciation.",
+    "tags": "profit taking,selling strategy,gains,rebalancing,exit strategy"
+  },
+  {
+    "id": "inv-005",
+    "title": "Rebalancing Your Portfolio",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Portfolio rebalancing involves periodically buying or selling assets to maintain your desired allocation. Common triggers include quarterly time-based rebalancing or threshold-based rebalancing when any asset drifts more than 5% from its target. Rebalancing forces you to buy low and sell high systematically. Without rebalancing, a portfolio naturally becomes concentrated in its best-performing assets, increasing risk. Studies show that regular rebalancing can improve risk-adjusted returns over time.",
+    "tags": "rebalancing,allocation,quarterly review,drift threshold,risk management"
+  },
+  {
+    "id": "inv-006",
+    "title": "Risk-Return Tradeoff",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "The risk-return tradeoff states that potential return rises with an increase in risk. Low-risk investments like government bonds offer lower returns, while higher-risk investments like stocks offer potentially higher returns. Understanding this relationship is crucial for building a portfolio that matches your risk tolerance. The efficient frontier, a concept from Modern Portfolio Theory, represents the set of portfolios that offer the highest expected return for each level of risk.",
+    "tags": "risk return,tradeoff,efficient frontier,modern portfolio theory,bonds,stocks"
+  },
+  {
+    "id": "inv-007",
+    "title": "Compound Interest and Long-Term Growth",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Compound interest is the addition of interest to the principal sum, meaning interest earns interest over time. The Rule of 72 provides a quick estimate: divide 72 by the annual return rate to find how many years it takes to double your money. At 8% annual returns, money doubles approximately every 9 years. Starting to invest early gives compound interest more time to work, which is why even small regular investments can grow significantly over decades. A $500 monthly investment at 8% annual return grows to approximately $750,000 in 30 years.",
+    "tags": "compound interest,rule of 72,long-term,growth,time value of money"
+  },
+  {
+    "id": "inv-008",
+    "title": "Understanding Market Volatility",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Volatility measures the degree of variation in trading prices over time. High volatility means prices can change dramatically in a short period. The VIX index, often called the 'fear index', measures expected market volatility. Historical average annual volatility for the S&P 500 is about 15-20%. Volatility is not the same as risk — it's a component of risk. Long-term investors can benefit from volatility by buying during dips. Short-term traders need to manage volatility carefully to protect capital.",
+    "tags": "volatility,VIX,market fluctuations,risk,standard deviation"
+  },
+  {
+    "id": "inv-009",
+    "title": "Asset Allocation by Age",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "A traditional rule of thumb is to subtract your age from 110 to determine the percentage of your portfolio in stocks, with the remainder in bonds and fixed income. For example, a 30-year-old would have 80% in stocks and 20% in bonds. This formula adjusts risk exposure as you age, becoming more conservative over time. However, this is a starting point — actual allocation should consider your specific financial goals, risk tolerance, income stability, and retirement timeline.",
+    "tags": "asset allocation,age rule,stocks,bonds,retirement,risk tolerance"
+  },
+  {
+    "id": "inv-010",
+    "title": "Stop-Loss Strategies",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "A stop-loss order automatically sells a security when it reaches a certain price, limiting potential losses. Common strategies include fixed stop-losses (selling at a specific price) and trailing stop-losses (selling when the price drops a percentage from its peak). A typical trailing stop-loss is set at 10-15% below the highest price reached. Stop-losses help remove emotion from selling decisions and protect against large drawdowns. However, they can also trigger unnecessary sales during temporary dips.",
+    "tags": "stop-loss,trailing stop,risk management,selling,downside protection"
+  },
+  {
+    "id": "inv-011",
+    "title": "Value vs Growth Investing",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Value investing involves buying stocks that appear underpriced relative to their fundamentals (low P/E, high dividend yield). Growth investing focuses on companies with above-average growth potential, often trading at higher valuations. Value stocks tend to outperform during market recoveries, while growth stocks often lead during bull markets. A balanced portfolio may include both styles. Warren Buffett's approach combines elements of both: buying great companies at fair prices.",
+    "tags": "value investing,growth investing,P/E ratio,Warren Buffett,stock selection"
+  },
+  {
+    "id": "inv-012",
+    "title": "Dividend Investing Fundamentals",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Dividend investing focuses on stocks that pay regular dividends, providing a steady income stream. Key metrics include dividend yield (annual dividend / stock price), payout ratio (dividends / earnings), and dividend growth rate. Dividend aristocrats are S&P 500 companies that have increased dividends for 25+ consecutive years. Reinvesting dividends through DRIP programs accelerates compound growth. High-yield stocks (above 5%) may signal financial distress, so quality assessment is essential.",
+    "tags": "dividends,yield,income investing,DRIP,dividend aristocrats,payout ratio"
+  },
+  {
+    "id": "inv-013",
+    "title": "Tax-Efficient Investing",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Tax-efficient investing strategies minimize the tax impact on investment returns. Key strategies include holding investments for over one year to qualify for lower long-term capital gains rates, using tax-loss harvesting to offset gains with losses, maximizing contributions to tax-advantaged accounts (401k, IRA, Roth IRA), and placing high-income assets in tax-deferred accounts. The difference between pre-tax and after-tax returns can significantly impact long-term wealth accumulation.",
+    "tags": "taxes,tax efficiency,capital gains,tax-loss harvesting,IRA,401k"
+  },
+  {
+    "id": "inv-014",
+    "title": "Emergency Fund Before Investing",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Before investing in the stock market, financial advisors recommend building an emergency fund covering 3-6 months of living expenses. This fund should be kept in highly liquid, low-risk accounts like high-yield savings accounts. Without an emergency fund, unexpected expenses may force you to sell investments at unfavorable times, potentially locking in losses. The emergency fund provides a financial buffer that allows you to maintain your investment strategy through market downturns.",
+    "tags": "emergency fund,savings,liquidity,financial planning,risk management"
+  },
+  {
+    "id": "inv-015",
+    "title": "Market Timing vs Time in Market",
+    "category": "INVESTMENT_PRINCIPLES",
+    "content": "Research consistently shows that time in the market beats timing the market. Missing just the 10 best trading days over a 20-year period can cut total returns by more than half. Studies by Dalbar show that the average investor significantly underperforms the market due to poor timing decisions driven by emotion. A buy-and-hold strategy with regular contributions has historically outperformed most active trading strategies. The key is to stay invested through market cycles rather than trying to predict short-term movements.",
+    "tags": "market timing,buy and hold,long-term investing,behavioral finance,patience"
+  }
+]

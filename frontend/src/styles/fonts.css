@@ -1,0 +1,5 @@
+/* Import fonts from Google Fonts with preconnect optimization */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+/* SF Pro Display approximation using system fonts */
+/* Note: True SF Pro Display requires Apple's font license. Using high-quality system font stack */
